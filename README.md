@@ -106,4 +106,32 @@ From the “osTicket-Installation-Files” folder, unzip PHP 7.3.8 (php-7.3.8-nt
 </p>
 <br />
 
+<p>
+<img width="320" height="199" alt="image" src="https://github.com/user-attachments/assets/97995272-ae7d-4eca-a986-4a0d5261a584" />
+</p>
+<p>
+From the “osTicket-Installation-Files” folder, install VC_redist.x86.exe.
+</p>
+<br />
 
+<p>
+<img width="325" height="258" alt="image" src="https://github.com/user-attachments/assets/c799097b-c72b-4dbd-94d2-bf332b1564e8" />
+</p>
+<p>
+From the “osTicket-Installation-Files” folder, install MySQL 5.5.62 (mysql-5.5.62-win32.msi).
+<p>Typical Setup ->
+Launch Configuration Wizard (after install) ->
+Standard Configuration ->
+Username: root
+Password: root
+</p>
+</p>
+<br />
+
+<p>
+<img width="621" height="716" alt="image" src="https://github.com/user-attachments/assets/e4478ea1-b40f-420f-8171-36978a87ed69" />
+</p>
+<p>
+Open IIS as an Admin
+</p>
+<br />
