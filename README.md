@@ -73,3 +73,37 @@ Download this zip file within your virtual machine and extract it: https://drive
 
 <p>- Go to the web browser of your preference and type 127.0.0.1 which is a loopback address that lets us communicate with our own system.</p>
 <br />
+
+<p>
+<img width="306" height="256" alt="image" src="https://github.com/user-attachments/assets/c4028015-d336-4356-8c8f-f0efb5312141" />
+</p>
+<p>
+From the “osTicket-Installation-Files” folder, install PHP Manager for IIS (PHPManagerForIIS_V1.5.0.msi)
+</p>
+<br />
+
+<p>
+<img width="302" height="237" alt="image" src="https://github.com/user-attachments/assets/85a7ddf6-ed37-435f-98f9-980c76641705" />
+</p>
+<p>
+From the “osTicket-Installation-Files” folder install the Rewrite Module (rewrite_amd64_en-US.msi).
+</p>
+<br />
+
+<p>
+<img width="446" height="417" alt="image" src="https://github.com/user-attachments/assets/9bc8225f-d40e-47c9-9104-41887da6aad2" />
+</p>
+<p>
+Create the directory C:\PHP.
+</p>
+<br />
+
+<p>
+<img width="414" height="309" alt="image" src="https://github.com/user-attachments/assets/8383ec86-7339-4d6d-93bb-02da82bd7d7a" />
+</p>
+<p>
+From the “osTicket-Installation-Files” folder, unzip PHP 7.3.8 (php-7.3.8-nts-Win32-VC15-x86.zip) into the “C:\PHP” folder.
+</p>
+<br />
+
+
