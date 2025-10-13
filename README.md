@@ -137,7 +137,7 @@ Open IIS as an Admin
 <br />
 
 <p>
-<img width="613" height="715" alt="image" src="https://github.com/user-attachments/assets/36edfd00-3fec-483e-ac94-3a1242126ae8" />
+<img width="620" height="551" alt="image" src="https://github.com/user-attachments/assets/8d872946-4d1c-48bb-8a2a-8e4c5435e19b" />
 </p>
 <p>
 Register PHP from within IIS (PHP Manager -> C:\PHP\php-cgi.exe)
