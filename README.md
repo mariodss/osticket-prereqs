@@ -152,3 +152,13 @@ Register PHP from within IIS (PHP Manager -> C:\PHP\php-cgi.exe)
 Reload IIS (Open IIS, Stop and Start the server)
 </p>
 <br />
+
+<p>
+<img width="618" height="648" alt="image" src="https://github.com/user-attachments/assets/f1cb9a20-f154-4cac-a164-45e1c1b6d16e" />
+</p>
+<p>Install osTicket v1.15.8 </p>
+<p></p>-From the “osTicket-Installation-Files” folder, unzip “osTicket-v1.15.8.zip” and copy the “upload” folder into “c:\inetpub\wwwroot”</p>
+<p>-Within “c:\inetpub\wwwroot”, Rename “upload” to “osTicket”</p>
+
+</p>
+<br />
