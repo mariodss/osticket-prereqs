@@ -135,3 +135,20 @@ Password: root
 Open IIS as an Admin
 </p>
 <br />
+
+<p>
+<img width="613" height="715" alt="image" src="https://github.com/user-attachments/assets/36edfd00-3fec-483e-ac94-3a1242126ae8" />
+</p>
+<p>
+Register PHP from within IIS (PHP Manager -> C:\PHP\php-cgi.exe)
+</p>
+<br />
+
+
+<p>
+<img width="618" height="648" alt="image" src="https://github.com/user-attachments/assets/f1cb9a20-f154-4cac-a164-45e1c1b6d16e" />
+</p>
+<p>
+Reload IIS (Open IIS, Stop and Start the server)
+</p>
+<br />
