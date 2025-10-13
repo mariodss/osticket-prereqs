@@ -154,7 +154,10 @@ Reload IIS (Open IIS, Stop and Start the server)
 <br />
 
 <p>
-<img width="618" height="648" alt="image" src="https://github.com/user-attachments/assets/f1cb9a20-f154-4cac-a164-45e1c1b6d16e" />
+<img width="441" height="418" alt="image" src="https://github.com/user-attachments/assets/f662fd89-fe98-4ec1-b5ad-63bdb806a4ea" />
+</p>
+<p>
+<img width="443" height="406" alt="image" src="https://github.com/user-attachments/assets/f263653e-e79d-420f-9f2c-32b0dee0b773" />
 </p>
 <p>Install osTicket v1.15.8 </p>
 <p></p>-From the “osTicket-Installation-Files” folder, unzip “osTicket-v1.15.8.zip” and copy the “upload” folder into “c:\inetpub\wwwroot”</p>
