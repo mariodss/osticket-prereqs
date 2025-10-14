@@ -165,3 +165,66 @@ Reload IIS (Open IIS, Stop and Start the server)
 
 </p>
 <br />
+
+<p>
+<img width="616" height="590" alt="image" src="https://github.com/user-attachments/assets/e667ed7c-9a1c-4128-885b-e16864f32f8b" />
+</p>
+<p>
+Reload IIS (Open IIS, Stop and Start the server)
+</p>
+<br />
+
+<p>
+<img width="618" height="537" alt="image" src="https://github.com/user-attachments/assets/9428f0ca-5cc1-418e-bdb1-5595fc8a1e50" />
+<img width="609" height="702" alt="image" src="https://github.com/user-attachments/assets/cdfe3e09-2c49-4315-8dd1-11d0d398a422" />
+</p>
+<p>Go to sites -> Default -> osTicket</p>
+<p>-On the right, click “Browse *:80”</p>
+<br />
+
+<p>
+<img width="617" height="602" alt="image" src="https://github.com/user-attachments/assets/d95a2b23-5e07-4bad-aa97-e6d1f69efefb" />
+<img width="348" height="563" alt="image" src="https://github.com/user-attachments/assets/f810c330-0d3d-4977-964f-0bbedc3bc660" />
+</p>
+<p>Note that some extensions are not enabled</p>
+<p>Go back to IIS, sites -> Default -> osTicket</p>
+<p>Double-click PHP Manager</p>
+<p>Click “Enable or disable an extension”</p>
+<p>-Enable: php_imap.dll</p>
+<p>-Enable: php_intl.dll</p>
+<p>-Enable: php_opcache.dll</p>
+<p>Refresh the osTicket site in your browser, observe the changes</p>
+
+<br />
+
+<p>
+<img width="446" height="405" alt="image" src="https://github.com/user-attachments/assets/b4bc67ce-86d6-49c7-94a7-cc8a30647114" />
+<img width="442" height="406" alt="image" src="https://github.com/user-attachments/assets/7041c9b8-1d81-4294-8509-d60d1b66cf90" />
+</p>
+<p>Rename: ost-config.php</p>
+<p>-From: C:\inetpub\wwwroot\osTicket\include\ost-sampleconfig.php</p>
+<p>-To: C:\inetpub\wwwroot\osTicket\include\ost-config.php</p>
+<br />
+
+<p>
+<img width="451" height="490" alt="image" src="https://github.com/user-attachments/assets/2174d17c-cf6a-410a-9078-43b596782618" />
+<img width="511" height="322" alt="image" src="https://github.com/user-attachments/assets/435c3a93-c6e7-406f-b639-8efddba1ceda" />
+<img width="604" height="391" alt="image" src="https://github.com/user-attachments/assets/7981ce53-1ce6-4ea7-91b6-798e4c224e19" />
+</p>
+<p>Assign Permissions: ost-config.php</p>
+<p>-Disable inheritance -> Remove All</p>
+<p>-New Permissions -> Everyone -> All</p>
+
+
+<br />
+
+
+<p>
+<img width="612" height="657" alt="image" src="https://github.com/user-attachments/assets/6269f307-d74c-4ab2-81d0-b05de83913e3" />
+</p>
+<p>Continue Setting up osTicket in the browser (click Continue)</p>
+<p>-Name Helpdesk</p>
+<p>-Default email (receives email from customers)</p>
+
+
+<br />
