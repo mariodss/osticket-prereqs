@@ -226,5 +226,37 @@ Reload IIS (Open IIS, Stop and Start the server)
 <p>-Name Helpdesk</p>
 <p>-Default email (receives email from customers)</p>
 
+<br />
+
+<p>
+<img width="397" height="306" alt="image" src="https://github.com/user-attachments/assets/4d0fb6a6-97b3-4e1a-bf95-2ff2102cba57" />
+<img width="460" height="308" alt="image" src="https://github.com/user-attachments/assets/60283c36-c7ae-45ed-98ca-0dd43e7ba12c" />
+<img width="602" height="401" alt="image" src="https://github.com/user-attachments/assets/5eadd636-6c83-4cfb-9c8b-dc25323111bc" />
+</p>
+<p>From the “osTicket-Installation-Files” folder, install HeidiSQL.</p>
+<p>-Open Heidi SQL</p>
+<p>-Create a new session, root/root</p>
+<p>-Create a database called “osTicket”</p>
+
+<br />
+
+<p>
+<img width="473" height="216" alt="image" src="https://github.com/user-attachments/assets/f6becd76-62a9-44b4-a8c9-6823bb05bbed" />
+</p>
+<p>Continue Setting up osTicket in the browser</p>
+<p>-MySQL Database: osTicket</p>
+<p>-MySQL Username: root</p>
+<p>-MySQL Password: root</p>
+<p>Click “Install Now!”</p>
+
+<br />
+
+<p>
+<img width="636" height="183" alt="image" src="https://github.com/user-attachments/assets/35406096-b56d-4354-b501-a3cefa47277c" />
+<img width="555" height="324" alt="image" src="https://github.com/user-attachments/assets/3bb672cb-53b1-448e-ac03-e63393751cbf" />
+</p>
+<p>Congratulations, hopefully it is installed with no errors!</p>
+<p>-Browse to your help desk login page: http://localhost/osTicket/scp/login.php</p>
+<p>-End Users osTicket URL: http://localhost/osTicket/ </p>
 
 <br />
